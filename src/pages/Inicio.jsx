@@ -18,7 +18,7 @@ function Inicio()
                 <p>Hay más gente que comparte tu dolor y tu preocupación: ¿Quieres hablar con alguno de ellos?</p>
                 </div>
                 <div className="contenedor">
-                <button onClick={()=> navigate("/")}>Foro</button>
+                <button onClick={()=> navigate("/foro")}>Foro</button>
                 <button onClick={()=> navigate("/comparte-tu-experiencia")}>Comparte Tu Experiencia</button>
                 </div>
                 </div>

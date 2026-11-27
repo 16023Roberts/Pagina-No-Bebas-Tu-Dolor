@@ -1,17 +1,15 @@
-import "./tarjeta.css"
-function Tarjeta({imagen, titulo, descripcion, children}){
+import './TarjetaRespuesta.css'
+function TarjetaRespuesta ({titulo, fecha, descripcion, informacion}){
 
     return(
+            <div className="contenedor">
+                <h3>{titulo}</h3>
+                <p>{fecha}</p>
+                <p>{descripcion}</p>
+                <p>{informacion}</p>
+                <span>Ver información completa</span>
+            </div>
+    )
 
-        <div className="tarjeta">
-            <img className="imagenTarjeta"
-            src={imagen}
-            alt={titulo}
-            />
-            <h2>{titulo}</h2>
-            <p>{descripcion}</p>
-            {children}
-        </div>
-    );
 }
-export default Tarjeta
+export default TarjetaRespuesta

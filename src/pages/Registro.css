@@ -2,7 +2,7 @@
 .login {
     font-family: "Share Tech", sans-serif;
     min-height: 100vh;
-    background-color: #c5daf5;
+    background-color: #f1e4d0;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -51,8 +51,8 @@ header {
 /* PESTAÑA ACTIVA */
 .login-pestanas button.activo {
     font-family: "Share Tech", sans-serif;
-    color: #003e58;
-    border-bottom: 3px solid #003e58;
+    color: #583c00;
+    border-bottom: 3px solid #583c00;
     font-weight: bold;
 }
 
@@ -64,13 +64,13 @@ header {
 
 .login-formulario h2 {
     font-family: "Share Tech", sans-serif;
-    color: #173653;
+    color: #533217;
     margin-bottom: 5px;
 }
 
 .login-formulario p {
     font-family: "Share Tech", sans-serif;
-    color: #173653;
+    color:#533217;
     margin-bottom: 25px;
 }
 
@@ -93,7 +93,7 @@ header {
     width: 100%;
     padding: 13px;
     margin-top: 15px;
-    background-color: #003e58;
+    background-color: #533217;
     color: white;
     border: none;
     border-radius: 25px;
@@ -102,5 +102,5 @@ header {
 }
 
 .login-formulario form button:hover {
-    background-color: #075675;
+    background-color: #533217;
 }

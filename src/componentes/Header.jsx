@@ -5,6 +5,9 @@ function Header()
 {
     return(
         <header>
+            <link rel="preconnect" href="https://fonts.googleapis.com"></link>
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin></link>
+            <link href="https://fonts.googleapis.com/css2?family=Share+Tech&display=swap" rel="stylesheet"></link>
             <nav>
                 <Link className="inicio" to='/'>Inicio</Link>
             </nav>
