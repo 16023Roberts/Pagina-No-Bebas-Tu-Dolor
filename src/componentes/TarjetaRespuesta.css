@@ -1,0 +1,38 @@
+.contenedor {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+    width: 100%;
+    max-width: 650px;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.contenedor:hover {
+    background-color: #f8f8f8;
+    border-color: #bdbdbd;
+}
+
+.contenedor h3 {
+    color: #333333;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.contenedor p {
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.contenedor span {
+    display: inline-block;
+    color: #d97d64;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 8px;
+}

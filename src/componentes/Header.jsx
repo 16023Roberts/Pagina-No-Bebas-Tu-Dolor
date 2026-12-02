@@ -5,10 +5,15 @@ function Header()
 {
     return(
         <header>
-            <Link to='/'>Inicio</Link>
+            <link rel="preconnect" href="https://fonts.googleapis.com"></link>
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin></link>
+            <link href="https://fonts.googleapis.com/css2?family=Share+Tech&display=swap" rel="stylesheet"></link>
             <nav>
+                <Link className="inicio" to='/'>Inicio</Link>
+            </nav>
             
-            <Link to='/login'><UserRound size={25}/></Link>
+            <nav>
+            <Link to='/login'><UserRound size={40}/></Link>
             <Link to='/registro'>Registro</Link>
             </nav>
             
