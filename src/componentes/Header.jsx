@@ -13,7 +13,6 @@ function Header()
             </nav>
             
             <nav>
-            
             <Link to='/login'><UserRound size={40}/></Link>
             <Link to='/registro'>Registro</Link>
             </nav>

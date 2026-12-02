@@ -1,13 +1,13 @@
 import { useState } from "react";
 import Boton from "../componentes/Boton";
 import Modal from "../componentes/Modal";
-
+import { useNavigate } from 'react-router-dom'
 
 function ComparteTuExperiencia(){
 
     const[mostrar, setMostrar]= useState(false)
     const[mensaje, setMensaje]= useState("")
-
+    const navigate= useNavigate()
     const[comentario, setComentario]=useState("")
 
 
@@ -17,12 +17,11 @@ function ComparteTuExperiencia(){
 
     function enviarForm(evento){
         evento.preventDefault();
-        if( comentario.trim()=== "" ){
-            setMensaje("Complete todos los campos")
-        } else{
+      
+       
             setMensaje("Se envió correctamente")
             limpiarFormulario()
-        }
+        
 
         setMostrar(true)
     }
@@ -40,6 +39,7 @@ function ComparteTuExperiencia(){
             <textarea
             value={comentario}
             onChange={(evento)=> setComentario(evento.target.value)}
+            required
             />
 
             <button type="submit">Enviar</button>
@@ -50,7 +50,7 @@ function ComparteTuExperiencia(){
             <Modal>
                 <h2>Mensaje</h2>
                 <p>{mensaje}</p>
-                <Boton funcion={cerrarMensaje}>Aceptar</Boton>
+                <button onClick={()=> navigate("/foro")}>Aceptar</button>
             </Modal>
         )}
         </main>
