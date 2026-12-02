@@ -17,8 +17,6 @@ function ComparteTuExperiencia(){
 
     function enviarForm(evento){
         evento.preventDefault();
-      
-       
             setMensaje("Se envió correctamente")
             limpiarFormulario()
         
